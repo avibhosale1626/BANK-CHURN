@@ -118,5 +118,5 @@ Avinash Bhosale
 GitHub: @avibhosale1626
 
 🔗 Repository
- BANK-CHURN1 – GitHub Repository
+ BANK-CHURN – GitHub Repository
 
